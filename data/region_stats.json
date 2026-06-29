@@ -1,0 +1,135 @@
+{
+  "regions": [
+    {
+      "region": "Mandalay",
+      "passed": 28393,
+      "total_est": 73806,
+      "pass_rate": 38.47,
+      "with_distinction": 8738,
+      "distinction_rate": 30.78
+    },
+    {
+      "region": "Yangon",
+      "passed": 23203,
+      "total_est": 71012,
+      "pass_rate": 32.67,
+      "with_distinction": 5664,
+      "distinction_rate": 24.41
+    },
+    {
+      "region": "Ayeyarwady",
+      "passed": 16385,
+      "total_est": 94569,
+      "pass_rate": 17.33,
+      "with_distinction": 3069,
+      "distinction_rate": 18.73
+    },
+    {
+      "region": "Bago",
+      "passed": 14315,
+      "total_est": 45798,
+      "pass_rate": 31.26,
+      "with_distinction": 2976,
+      "distinction_rate": 20.79
+    },
+    {
+      "region": "Magway",
+      "passed": 12390,
+      "total_est": 31301,
+      "pass_rate": 39.58,
+      "with_distinction": 3653,
+      "distinction_rate": 29.48
+    },
+    {
+      "region": "Shan",
+      "passed": 7998,
+      "total_est": 32779,
+      "pass_rate": 24.4,
+      "with_distinction": 1737,
+      "distinction_rate": 21.72
+    },
+    {
+      "region": "Naypyitaw",
+      "passed": 7021,
+      "total_est": 24865,
+      "pass_rate": 28.24,
+      "with_distinction": 1630,
+      "distinction_rate": 23.22
+    },
+    {
+      "region": "Kachin",
+      "passed": 6330,
+      "total_est": 16757,
+      "pass_rate": 37.78,
+      "with_distinction": 1328,
+      "distinction_rate": 20.98
+    },
+    {
+      "region": "Mon",
+      "passed": 5924,
+      "total_est": 16868,
+      "pass_rate": 35.12,
+      "with_distinction": 1410,
+      "distinction_rate": 23.8
+    },
+    {
+      "region": "Sagaing",
+      "passed": 5905,
+      "total_est": 21182,
+      "pass_rate": 27.88,
+      "with_distinction": 1293,
+      "distinction_rate": 21.9
+    },
+    {
+      "region": "Tanintharyi",
+      "passed": 2764,
+      "total_est": 8759,
+      "pass_rate": 31.56,
+      "with_distinction": 663,
+      "distinction_rate": 23.99
+    },
+    {
+      "region": "Kayin",
+      "passed": 1687,
+      "total_est": 6704,
+      "pass_rate": 25.16,
+      "with_distinction": 328,
+      "distinction_rate": 19.44
+    },
+    {
+      "region": "Rakhine",
+      "passed": 820,
+      "total_est": 3466,
+      "pass_rate": 23.66,
+      "with_distinction": 231,
+      "distinction_rate": 28.17
+    },
+    {
+      "region": "Kayah",
+      "passed": 234,
+      "total_est": 671,
+      "pass_rate": 34.87,
+      "with_distinction": 55,
+      "distinction_rate": 23.5
+    },
+    {
+      "region": "Chin",
+      "passed": 161,
+      "total_est": 1256,
+      "pass_rate": 12.82,
+      "with_distinction": 21,
+      "distinction_rate": 13.04
+    }
+  ],
+  "global": {
+    "passed": 133530,
+    "total_est": 449793,
+    "pass_rate": 29.69,
+    "fail_rate": 70.31
+  },
+  "unmatched_prefixes": [
+    "နခ",
+    "အ‌ဖပ"
+  ],
+  "unmatched_count": 143
+}

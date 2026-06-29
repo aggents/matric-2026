@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data too large for git (download via scripts/)
+all_students*.json
+all_students*.csv
+
+# OS
+.DS_Store
